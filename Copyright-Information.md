@@ -1,0 +1,1 @@
+The material found on this site is copyrighted by ISO, but is freely distributed as all ISO Vocabulary documents can be shared for free. The master branch on this site reflects approved ISO material. The development branch contains the most recent draft being discussed within the WG. 
