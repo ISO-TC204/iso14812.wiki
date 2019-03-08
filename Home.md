@@ -15,7 +15,7 @@ The model can be viewed a few different ways from this website as indicated in t
 
 Click on the following links for more information:
 
-* [How to submit an issue](How-to-Submit-an-Issue)
+* [How to submit a comment](How-to-Submit-a-Comment)
 * [Process used to develop terms](Process-to-Develop-Terms)
 * [Copyright information](Copyright-Information)
 
