@@ -19,6 +19,7 @@ Click on the following links for more information:
 
 * [How to submit a comment](How-to-Submit-a-Comment)
 * [Process used to develop terms](Process-to-Develop-Terms)
+* [Process used to update website](Process-to-Update-Website)
 * [Copyright information](Copyright-Information)
 
 The material found under the development branch is work in progress. ISO 14812 is has not yet been sent to ballot and all content is subject to change.
