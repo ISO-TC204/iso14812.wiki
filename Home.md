@@ -2,6 +2,8 @@ This repository is provided to promote the collaborative development of terminol
 
 The model can be viewed a few different ways from this website as indicated in the table below. Approved versions are stored in the "master" branch while the latest drafts are stored in the "development" branch. 
 
+All of the views are generated from the EAP source file and, in theory, should provide the same information.  However, the formal version of any definition is the one that is formally approved by ISO within the ISO document (PDF) format. Prior to publication, all information is subject to change and users should refer to the latest update of any term - as the EAP file is the ultimate source; it is generally the most up-to-date, but we try to keep the website synchronized with any major changes to facilitate review.
+
 |Format | Description                                                        |Master Link [1] | Development Link|
 |-------|--------------------------------------------------------------------|------------|-----------------|
 |EAP    |The complete UML model stored in its source Enterprise Architect 14 file format| N/A        |[14812.eap](https://github.com/ISO-TC204/iso14812/blob/development/14812.eap)
