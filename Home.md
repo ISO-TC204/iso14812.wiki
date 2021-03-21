@@ -12,7 +12,7 @@ All of the views are generated from the EAP source file and, in theory, should p
 |XMI    |The UML model exported to XMI 2.1 format, which can be imported into most UML modelling tools|N/A|[14812.xml](https://github.com/ISO-TC204/iso14812/blob/development/14812.xml)
 |XML    |A simple listing of every term along with all of its meta-attributes in an XML format. This file is particularly useful for identifying changes between versions by performing a diff using a simple text diff tool|N/A|[full_listing.xml](https://github.com/ISO-TC204/iso14812/blob/development/full_listing.xml)
 
-[1] As of November 2020, the first release of ISO 14812 is still undergoing a Draft Technical Specification ballot with publication expected in early 2021; therefore the master branch is largely empty for now.
+[1] As of March 2021, the first release of ISO 14812 has passed its ballot for a Draft Technical Specification, but a final opportunity is being provided for comments to ensure consensus throughout ITS. Finalization of the document is expected by October 2021 with publication likely in early 2022. The master branch will remain empty until the text is finalized.
 
 Click on the following links for more information:
 
